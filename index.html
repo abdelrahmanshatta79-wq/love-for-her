@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إلى حبيبتي ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  background: #fff0f5;
+  color: #8e3154;
+  text-align: center;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+h1 {
+  color: #c34c79;
+}
+
+.envelope {
+  font-size: 110px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.envelope:hover {
+  transform: scale(1.1);
+}
+
+#letter {
+  display: none;
+  max-width: 500px;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px #e7a9c1;
+  line-height: 2;
+  animation: appear .8s;
+}
+
+@keyframes appear {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+button {
+  border: none;
+  background: #d65c8a;
+  color: white;
+  padding: 13px 28px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+section {
+  padding: 50px 20px;
+}
+
+.card {
+  background: white;
+  margin: 15px auto;
+  padding: 22px;
+  max-width: 450px;
+  border-radius: 18px;
+  box-shadow: 0 4px 15px #edc4d3;
+}
+
+footer {
+  padding: 35px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+  <h1>رسالة صغيرة ليكي ❤️</h1>
+
+  <div class="envelope" onclick="openLetter()">
+    💌
+  </div>
+
+  <p>اضغطي على الظرف يا حبيبتي</p>
+
+  <div id="letter">
+    <h2>إلى أجمل شخص في حياتي ❤️</h2>
+    <p>
+      يمكن الكلام مش هيقدر يوصف مكانتك عندي،
+      بس حبيت أعملك حاجة صغيرة تفضل تفكرك
+      قد إيه إنتي مميزة بالنسبالي.
+    </p>
+    <p>بحبك ❤️</p>
+    <button onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'})">
+      كملي المفاجأة
+    </button>
+  </div>
+</div>
+
+<section id="memories">
+  <h1>حكايتنا ❤️</h1>
+  <div class="card">
+    <h2>بدايتنا</h2>
+    <p>هنا هنحط تاريخ بداية حكايتنا.</p>
+  </div>
+</section>
+
+<section>
+  <h1>ذكرياتنا 📸</h1>
+  <div class="card">
+    هنا هتكون صورنا وأجمل لحظاتنا.
+  </div>
+</section>
+
+<section>
+  <h1>رسالة أخيرة ❤️</h1>
+  <div class="card">
+    كل يوم معاكي حكاية جديدة،
+    ويا رب نفضل نكتب حكايتنا سوا.
+  </div>
+</section>
+
+<footer>Made with ❤️ just for you</footer>
+
+<script>
+function openLetter() {
+  document.getElementById('letter').style.display = 'block';
+}
+</script>
+
+</body>
+</html>
