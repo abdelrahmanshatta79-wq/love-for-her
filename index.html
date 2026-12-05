@@ -78,6 +78,24 @@ section {
   max-width: 450px;
   border-radius: 18px;
   box-shadow: 0 4px 15px #edc4d3;
+  line-height: 2;
+}
+
+.counter {
+  font-size: 19px;
+  color: #c34c79;
+}
+
+.memory-img {
+  width: 100%;
+  border-radius: 15px;
+  display: block;
+}
+
+.message {
+  white-space: pre-line;
+  line-height: 2.2;
+  font-size: 17px;
 }
 
 footer {
@@ -91,9 +109,7 @@ footer {
 <div class="hero">
   <h1>رسالة صغيرة ليكي ❤️</h1>
 
-  <div class="envelope" onclick="openLetter()">
-    💌
-  </div>
+  <div class="envelope" onclick="openLetter()">💌</div>
 
   <p>اضغطي على الظرف يا حبيبتي</p>
 
@@ -105,32 +121,17 @@ footer {
       قد إيه إنتي مميزة بالنسبالي.
     </p>
     <p>بحبك ❤️</p>
-    <button onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'})">
+    <button onclick="document.getElementById('our-story').scrollIntoView({behavior:'smooth'})">
       كملي المفاجأة
     </button>
   </div>
 </div>
 
-<section id="memories">
+<section id="our-story">
   <h1>حكايتنا ❤️</h1>
   <div class="card">
     <h2>بدايتنا</h2>
-    <p>هنا هنحط تاريخ بداية حكايتنا.</p>
-  </div>
-</section>
-
-<section>
-  <h1>ذكرياتنا 📸</h1>
-  <div class="card">
-    هنا هتكون صورنا وأجمل لحظاتنا.
-  </div>
-</section>
-
-<section>
-  <h1>رسالة أخيرة ❤️</h1>
-  <div class="card">
-    كل يوم معاكي حكاية جديدة،
-    ويا رب نفضل نكتب حكايتنا سوا.
+    <p>كل حاجة حلوة بدأت يوم ما اتعرفنا 🥰</p>
   </div>
 </section>
 
@@ -139,7 +140,6 @@ footer {
   <div class="card">
     <h2>ساعات ❤️</h2>
     <p>أغنية كل ما أسمعها أفتكرك</p>
-
     <iframe
       width="100%"
       height="200"
@@ -151,40 +151,71 @@ footer {
     </iframe>
   </div>
 </section>
-<section id="my-message">
-  <h1>ازيك يكوكو كل سنه وانتي طيبه عدينا السنه دي بحجات كتير الحلو والوحش بعملك رساله راس السنه وانا متخانق معاكي بس مش مشكله الخناق عمره ما يقصر في حبي ليكي عايز اقولك انا بحبك جدا ومش عايز اسيبك وعايز ربنا يكرمني واعرف اخطبك وتبقي من نصيبي لاني فعلا مش عايز حد غيرك الكلام ملغبط انا عارف بس انا بكتب الي في قلبي ولو حاجه جت في دماغي عايزك تعرفي تعرفي اني بحبك بحبك جدا وعمري ما هسيبك زي ما صحابك بيقولو انا بغير عليكي جدا وده حقي وده الطبيعي بين اي اتنين بيحبو بعض يارب تكون سنه سعيده علينا ونفضل مع بعض بحبك يكوكو  ❤️</h1>
 
+<section id="my-message">
+  <h1>كلام من قلبي ليكي ❤️</h1>
   <div class="card">
-    <p>
-      اكتبي هنا رسالتك ليها...
-    </p>
+    <p class="message">ازيك يكوكو كل سنه وانتي طيبه عدينا السنه دي بحجات كتير الحلو والوحش بعملك رساله راس السنه وانا متخانق معاكي بس مش مشكله الخناق عمره ما يقصر في حبي ليكي عايز اقولك انا بحبك جدا ومش عايز اسيبك وعايز ربنا يكرمني واعرف اخطبك وتبقي من نصيبي لاني فعلا مش عايز حد غيرك الكلام ملغبط انا عارف بس انا بكتب الي في قلبي ولو حاجه جت في دماغي عايزك تعرفي تعرفي اني بحبك بحبك جدا وعمري ما هسيبك زي ما صحابك بيقولو انا بغير عليكي جدا وده حقي وده الطبيعي بين اي اتنين بيحبو بعض يارب تكون سنه سعيده علينا ونفضل مع بعض بحبك يكوكو ❤️</p>
   </div>
 </section>
+
 <section id="our-time">
   <h1>حكايتنا مع الوقت ❤️</h1>
 
   <div class="card">
     <h2>من يوم ما اتعرفنا 🥰</h2>
     <p>22 يوليو 2025</p>
-    <h2 id="meet-counter">بيتحسب...</h2>
+    <h2 class="counter" id="meet-counter">بيتحسب...</h2>
   </div>
 
   <div class="card">
     <h2>من أول كلمة بحبك ❤️</h2>
     <p>1 نوفمبر 2025</p>
-    <h2 id="love-counter">بيتحسب...</h2>
+    <h2 class="counter" id="love-counter">بيتحسب...</h2>
   </div>
 </section>
 
+<section id="memories">
+  <h1>أجمل لحظاتنا 📸</h1>
+  <p>صور وذكريات هتفضل محفورة في قلبي</p>
+
+  <div class="card">
+    <img class="memory-img" src="images/IMG-20260130-WA0006.jpg" alt="ذكرياتنا الأولى">
+    <p>شايفه الحلاوه والطعامه والملامح الجميله  كله برفكت ❤️</p>
+  </div>
+
+  <div class="card">
+    <img class="memory-img" src="images/IMG-20260210-WA0023.jpg" alt="ذكرى جميلة">
+    <p>حبيت الصوره والاوت فيت ده ❤️</p>
+  </div>
+
+  <div class="card">
+    <img class="memory-img" src="images/IMG-20261010-WA0005.jpg" alt="لحظة مميزة">
+    <p>عقبال فستان الخطوبه  ❤️</p>
+  </div>
+
+  <div class="card">
+    <img class="memory-img" src="images/IMG-20261019-WA0015.jpg" alt="لحظة لا تنسى">
+    <p>كان عيد ميلاد الكوين ولا غلطه ❤️</p>
+  </div>
+</section>
+
+<footer>Made with ❤️ just for you</footer>
+
 <script>
+function openLetter() {
+  document.getElementById('letter').style.display = 'block';
+}
+
 function updateCounters() {
   const now = new Date();
 
   function calculate(startDate) {
-    let diff = now - startDate;
-    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
-    const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
-    const minutes = Math.floor((diff / (1000 * 60)) % 60);
+    const diff = now - startDate;
+
+    const days = Math.floor(diff / 86400000);
+    const hours = Math.floor((diff / 3600000) % 24);
+    const minutes = Math.floor((diff / 60000) % 60);
     const seconds = Math.floor((diff / 1000) % 60);
 
     return `${days} يوم و ${hours} ساعة و ${minutes} دقيقة و ${seconds} ثانية ❤️`;
@@ -199,37 +230,6 @@ function updateCounters() {
 
 updateCounters();
 setInterval(updateCounters, 1000);
-</script>
- <section id="memories">
-  <h1>أجمل لحظاتنا ❤️</h1>
-  <p>صور وذكريات هتفضل محفورة في قلبي</p>
-
-  <div class="card">
-    <img src="images/IMG-20260130-WA0006.jpg" width="100%" style="border-radius:15px;">
-    <p>اكتب هنا ذكرى الصورة الأولى ❤️</p>
-  </div>
-
-  <div class="card">
-    <img src="images/IMG-20260210-WA0023.jpg" width="100%" style="border-radius:15px;">
-    <p>اكتب هنا ذكرى الصورة التانية ❤️</p>
-  </div>
-
-  <div class="card">
-    <img src="images/IMG-20261010-WA0005.jpg" width="100%" style="border-radius:15px;">
-    <p>اكتب هنا ذكرى الصورة التالتة ❤️</p>
-  </div>
-
-  <div class="card">
-    <img src="images/IMG-20261019-WA0015.jpg" width="100%" style="border-radius:15px;">
-    <p>اكتب هنا ذكرى الصورة الرابعة ❤️</p>
-  </div>
-</section>
-  <footer>Made with ❤️ just for you</footer>
-
-<script>
-function openLetter() {
-  document.getElementById('letter').style.display = 'block';
-}
 </script>
 
 </body>
