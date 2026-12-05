@@ -4,13 +4,28 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>إلى حبيبتي ❤️</title>
- /* قلوب متحركة */
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Tahoma, Arial, sans-serif;
+  background: linear-gradient(135deg, #ffe0e9, #fff0f5, #ffd6e5);
+  color: #6b1838;
+  text-align: center;
+  overflow-x: hidden;
+}
+
 .hearts-bg {
   position: fixed;
   inset: 0;
   pointer-events: none;
   overflow: hidden;
-  z-index: 5;
+  z-index: 0;
 }
 
 .floating-heart {
@@ -18,7 +33,6 @@
   bottom: -40px;
   animation: floatUp linear infinite;
   opacity: 0.6;
-  pointer-events: none;
 }
 
 @keyframes floatUp {
@@ -26,232 +40,245 @@
     transform: translateY(0) rotate(0deg);
     opacity: 0;
   }
-  20% { opacity: 0.6; }
+  20% {
+    opacity: 0.6;
+  }
   to {
     transform: translateY(-110vh) rotate(360deg);
     opacity: 0;
   }
 }
-<style>
-* {
-  box-sizing: border-box;
-}
 
-body {
-<div class="hearts-bg" id="hearts-bg"></div>
-  margin: 0;
-  font-family: Tahoma, sans-serif;
-  background: #fff0f5;
-  color: #8e3154;
-  text-align: center;
+.hero, section, footer {
+  position: relative;
+  z-index: 1;
 }
 
 .hero {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding: 25px;
+  padding: 65px 20px 40px;
 }
 
 h1 {
-  color: #c34c79;
+  font-size: 32px;
+  color: #c2185b;
+}
+
+h2 {
+  color: #c2185b;
+}
+
+p {
+  line-height: 1.9;
+  font-size: 17px;
 }
 
 .envelope {
-  font-size: 110px;
+  font-size: 75px;
   cursor: pointer;
-  transition: .3s;
+  margin: 20px;
+  transition: transform 0.3s;
 }
 
 .envelope:hover {
-  transform: scale(1.1);
+  transform: scale(1.15);
 }
 
 #letter {
   display: none;
-  max-width: 500px;
-  background: white;
-  padding: 30px;
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 25px;
+  background: rgba(255,255,255,0.9);
   border-radius: 20px;
-  box-shadow: 0 8px 30px #e7a9c1;
-  line-height: 2;
-  animation: appear .8s;
-}
-
-@keyframes appear {
-  from {opacity: 0; transform: translateY(20px);}
-  to {opacity: 1; transform: translateY(0);}
-}
-
-button {
-  border: none;
-  background: #d65c8a;
-  color: white;
-  padding: 13px 28px;
-  border-radius: 30px;
-  cursor: pointer;
-  font-size: 16px;
+  box-shadow: 0 5px 20px #d88ba8;
+  line-height: 2.2;
+  font-size: 18px;
 }
 
 section {
-  padding: 50px 20px;
+  padding: 30px 15px;
+  margin: 20px auto;
+  max-width: 900px;
 }
 
-.card {
-  background: white;
+.counter-box {
+  background: rgba(255,255,255,0.8);
+  padding: 20px;
   margin: 15px auto;
-  padding: 22px;
-  max-width: 450px;
   border-radius: 18px;
-  box-shadow: 0 4px 15px #edc4d3;
-  line-height: 2;
+  max-width: 600px;
+  box-shadow: 0 3px 12px #e9a9c1;
 }
 
 .counter {
-  font-size: 19px;
-  color: #c34c79;
+  font-size: 18px;
+  font-weight: bold;
+  color: #ad1457;
+  direction: rtl;
 }
 
-.memory-img {
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.photo {
+  background: white;
+  padding: 12px;
+  border-radius: 18px;
+  box-shadow: 0 4px 15px #e5a2bc;
+}
+
+.photo img {
   width: 100%;
-  border-radius: 15px;
-  display: block;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 12px;
 }
 
-.message {
-  white-space: pre-line;
-  line-height: 2.2;
+.photo p {
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+.song {
+  max-width: 560px;
+  margin: 20px auto;
+}
+
+.song iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+  border-radius: 15px;
+}
+
+button {
+  background: #e91e63;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 30px;
   font-size: 17px;
+  cursor: pointer;
+  margin: 15px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ad1457;
+  transform: scale(1.05);
+}
+
+#surprise-message {
+  display: none;
+  background: rgba(255,255,255,0.9);
+  padding: 25px;
+  border-radius: 20px;
+  margin: 20px auto;
+  max-width: 600px;
+  font-size: 22px;
+  color: #c2185b;
 }
 
 footer {
-  padding: 35px;
+  padding: 30px 10px;
+  color: #ad1457;
 }
 </style>
 </head>
 
 <body>
 
+<div class="hearts-bg" id="hearts-bg"></div>
+
 <div class="hero">
   <h1>رسالة صغيرة ليكي ❤️</h1>
+  <p>في رسالة مستنياكي تفتحيها يا كوكو ❤️</p>
 
   <div class="envelope" onclick="openLetter()">💌</div>
-
-  <p>اضغطي على الظرف يا حبيبتي</p>
+  <p>اضغطي على الظرف ❤️</p>
 
   <div id="letter">
-    <h2>إلى أجمل شخص في حياتي ❤️</h2>
-    <p>
-      يمكن الكلام مش هيقدر يوصف مكانتك عندي،
-      بس حبيت أعملك حاجة صغيرة تفضل تفكرك
-      قد إيه إنتي مميزة بالنسبالي.
-    </p>
-    <p>بحبك ❤️</p>
-    <button onclick="document.getElementById('our-story').scrollIntoView({behavior:'smooth'})">
-      كملي المفاجأة
-    </button>
+    ازيك يكوكو كل سنه وانتي طيبه عدينا السنه دي بحجات كتير الحلو والوحش بعملك رساله راس السنه وانا متخانق معاكي بس مش مشكله الخناق عمره ما يقصر في حبي ليكي عايز اقولك انا بحبك جدا ومش عايز اسيبك وعايز ربنا يكرمني واعرف اخطبك وتبقي من نصيبي لاني فعلا مش عايز حد غيرك الكلام ملغبط انا عارف بس انا بكتب الي في قلبي ولو حاجه جت في دماغي عايزك تعرفي تعرفي اني بحبك بحبك جدا وعمري ما هسيبك زي ما صحابك بيقولو انا بغير عليكي جدا وده حقي وده الطبيعي بين اي اتنين بيحبو بعض يارب تكون سنه سعيده علينا ونفضل مع بعض بحبك يكوكو ❤️
   </div>
 </div>
 
-<section id="our-story">
-  <h1>حكايتنا ❤️</h1>
-  <div class="card">
-    <h2>بدايتنا</h2>
-    <p>كل حاجة حلوة بدأت يوم ما اتعرفنا 🥰</p>
+<section>
+  <h2>حكايتنا ❤️</h2>
+
+  <div class="counter-box">
+    <h3>من أول ما اتقابلنا ❤️</h3>
+    <p class="counter" id="meet-counter">جاري الحساب...</p>
+  </div>
+
+  <div class="counter-box">
+    <h3>من أول ما قولنا بحبك ❤️</h3>
+    <p class="counter" id="love-counter">جاري الحساب...</p>
   </div>
 </section>
 
-<section id="song">
-  <h1>أغنيتنا 🎵</h1>
-  <div class="card">
-    <h2>ساعات ❤️</h2>
-    <p>أغنية كل ما أسمعها أفتكرك</p>
+<section>
+  <h2>أغنيتنا 🎵</h2>
+  <p>أغنية ساعات ❤️</p>
+
+  <div class="song">
     <iframe
-      width="100%"
-      height="200"
       src="https://www.youtube.com/embed/CjjntbooFEc"
       title="أغنيتنا"
-      frameborder="0"
       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
       allowfullscreen>
     </iframe>
   </div>
 </section>
 
-<section id="my-message">
-  <h1>كلام من قلبي ليكي ❤️</h1>
-  <div class="card">
-    <p class="message">ازيك يكوكو كل سنه وانتي طيبه عدينا السنه دي بحجات كتير الحلو والوحش بعملك رساله راس السنه وانا متخانق معاكي بس مش مشكله الخناق عمره ما يقصر في حبي ليكي عايز اقولك انا بحبك جدا ومش عايز اسيبك وعايز ربنا يكرمني واعرف اخطبك وتبقي من نصيبي لاني فعلا مش عايز حد غيرك الكلام ملغبط انا عارف بس انا بكتب الي في قلبي ولو حاجه جت في دماغي عايزك تعرفي تعرفي اني بحبك بحبك جدا وعمري ما هسيبك زي ما صحابك بيقولو انا بغير عليكي جدا وده حقي وده الطبيعي بين اي اتنين بيحبو بعض يارب تكون سنه سعيده علينا ونفضل مع بعض بحبك يكوكو ❤️</p>
+<section>
+  <h2>صورنا ❤️</h2>
+
+  <div class="gallery">
+
+    <div class="photo">
+      <img src="images/IMG-20260130-WA0006.jpg" alt="صورتنا الأولى">
+      <p>كان عيد ميلاد الكوين ولا غلطه ❤️</p>
+    </div>
+
+    <div class="photo">
+      <img src="images/IMG-20260210-WA0023.jpg" alt="صورتنا الثانية">
+      <p>اجمل ملامح بحب الفستان ده عليكي جدا❤️</p>
+    </div>
+
+    <div class="photo">
+      <img src="images/IMG-20261010-WA0005.jpg" alt="صورتنا الثالثة">
+      <p>تحفهههه ❤️</p>
+    </div>
+
+    <div class="photo">
+      <img src="images/IMG-20261019-WA0015.jpg" alt="صورتنا الرابعة">
+      <p>بجد اوت فيت جامد انتي اصلا تحفه ❤️</p>
+    </div>
+
   </div>
 </section>
 
-<section id="our-time">
-  <h1>حكايتنا مع الوقت ❤️</h1>
+<section>
+  <h2>مفاجأة صغيرة ليكي 🎁</h2>
+  <button onclick="showSurprise()">اضغطي هنا يا كوكو ❤️</button>
 
-  <div class="card">
-    <h2>من يوم ما اتعرفنا 🥰</h2>
-    <p>22 يوليو 2025</p>
-    <h2 class="counter" id="meet-counter">بيتحسب...</h2>
-  </div>
-
-  <div class="card">
-    <h2>من أول كلمة بحبك ❤️</h2>
-    <p>1 نوفمبر 2025</p>
-    <h2 class="counter" id="love-counter">بيتحسب...</h2>
+  <div id="surprise-message">
+    بحبك يا كوكو ❤️
+    <br>
+    وربنا يخليكي ليا ونفضل مع بعض دايماً ❤️
   </div>
 </section>
 
-<section id="memories">
-  <h1>أجمل لحظاتنا 📸</h1>
-  <p>صور وذكريات هتفضل محفورة في قلبي</p>
-
-  <div class="card">
-    <img class="memory-img" src="images/IMG-20260130-WA0006.jpg" alt="ذكرياتنا الأولى">
-    <p>كان عيد ميلاد الكوين ولا غلطه ❤️</p>
-  </div>
-
-  <div class="card">
-    <img class="memory-img" src="images/IMG-20260210-WA0023.jpg" alt="ذكرى جميلة">
-    <p> اجمل ملامح بحب الفستان ده عليكي جدا❤️</p>
-  </div>
-
-  <div class="card">
-    <img class="memory-img" src="images/IMG-20261010-WA0005.jpg" alt="لحظة مميزة">
-    <p>تحفهههه  ❤️</p>
-  </div>
-
-  <div class="card">
-    <img class="memory-img" src="images/IMG-20261019-WA0015.jpg" alt="لحظة لا تنسى">
-    <p>بجد اوت فيت جامد انتي اصلا تحفه ❤️</p>
-  </div>
-</section>
-
-<section id="surprise">
-  <h1>لسه في مفاجأة أخيرة ❤️</h1>
-
-  <div class="card">
-    <h2>يا كوكو 🥹</h2>
-    <p>في حاجة عايز أقولها ليكي...</p>
-
-    <button onclick="showSurprise()">
-      اضغطي هنا ❤️
-    </button>
-
-    <p id="surprise-message" style="display:none;">
-      انتي أجمل صدفة حصلت في حياتي،
-      ويا رب تكوني معايا في كل سنيني الجاية.
-      بحبك يا كوكو ❤️
-    </p>
-  </div>
-</section>
-
-<footer>Made with ❤️ just for you</footer>
+<footer>
+  <p>معاكي كل الأيام أحلى ❤️</p>
+</footer>
 
 <script>
 function openLetter() {
-  document.getElementById('letter').style.display = 'block';
+  document.getElementById("letter").style.display = "block";
 }
 
 function updateCounters() {
@@ -275,20 +302,6 @@ function updateCounters() {
     calculate(new Date(2025, 10, 1));
 }
 
-updateCounters();
-setInterval(updateCounters, 1000);
-const heartsContainer = document.getElementById("hearts-bg");
-
-for (let i = 0; i < 20; i++) {
-  const heart = document.createElement("div");
-  heart.className = "floating-heart";
-  heart.textContent = "❤️";
-  heart.style.left = Math.random() * 100 + "%";
-  heart.style.animationDuration = (5 + Math.random() * 8) + "s";
-  heart.style.animationDelay = Math.random() * 8 + "s";
-  heart.style.fontSize = (12 + Math.random() * 18) + "px";
-  heartsContainer.appendChild(heart);
-}
 function showSurprise() {
   const message = document.getElementById("surprise-message");
   message.style.display = "block";
@@ -303,7 +316,8 @@ function showSurprise() {
     heart.style.fontSize = (18 + Math.random() * 25) + "px";
     heart.style.zIndex = "9999";
     heart.style.pointerEvents = "none";
-    heart.style.transition = "transform 3s ease-out, opacity 3s ease-out";
+    heart.style.transition =
+      "transform 3s ease-out, opacity 3s ease-out";
 
     document.body.appendChild(heart);
 
@@ -317,20 +331,26 @@ function showSurprise() {
   }
 }
 
+// القلوب المتحركة في الخلفية
 const heartsContainer = document.getElementById("hearts-bg");
 
 if (heartsContainer) {
   for (let i = 0; i < 20; i++) {
     const heart = document.createElement("div");
+
     heart.className = "floating-heart";
     heart.textContent = "❤️";
     heart.style.left = Math.random() * 100 + "%";
     heart.style.animationDuration = (5 + Math.random() * 8) + "s";
     heart.style.animationDelay = Math.random() * 8 + "s";
     heart.style.fontSize = (12 + Math.random() * 18) + "px";
+
     heartsContainer.appendChild(heart);
   }
 }
+
+updateCounters();
+setInterval(updateCounters, 1000);
 </script>
 
 </body>
