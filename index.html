@@ -4,13 +4,44 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>إلى حبيبتي ❤️</title>
+.hearts-bg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
 
+.floating-heart {
+  position: absolute;
+  bottom: -40px;
+  animation: floatUp linear infinite;
+  opacity: 0.6;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+  20% { opacity: 0.6; }
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.hero, section, footer {
+  position: relative;
+  z-index: 1;
+}
 <style>
 * {
   box-sizing: border-box;
 }
 
 body {
+<div class="hearts-bg" id="hearts-bg"></div>
   margin: 0;
   font-family: Tahoma, sans-serif;
   background: #fff0f5;
