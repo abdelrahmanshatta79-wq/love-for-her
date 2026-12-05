@@ -160,7 +160,47 @@ footer {
     </p>
   </div>
 </section>
-<footer>Made with ❤️ just for you</footer>
+<section id="our-time">
+  <h1>حكايتنا مع الوقت ❤️</h1>
+
+  <div class="card">
+    <h2>من يوم ما اتعرفنا 🥰</h2>
+    <p>22 يوليو 2025</p>
+    <h2 id="meet-counter">بيتحسب...</h2>
+  </div>
+
+  <div class="card">
+    <h2>من أول كلمة بحبك ❤️</h2>
+    <p>1 نوفمبر 2025</p>
+    <h2 id="love-counter">بيتحسب...</h2>
+  </div>
+</section>
+
+<script>
+function updateCounters() {
+  const now = new Date();
+
+  function calculate(startDate) {
+    let diff = now - startDate;
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+    const minutes = Math.floor((diff / (1000 * 60)) % 60);
+    const seconds = Math.floor((diff / 1000) % 60);
+
+    return `${days} يوم و ${hours} ساعة و ${minutes} دقيقة و ${seconds} ثانية ❤️`;
+  }
+
+  document.getElementById("meet-counter").textContent =
+    calculate(new Date(2025, 6, 22));
+
+  document.getElementById("love-counter").textContent =
+    calculate(new Date(2025, 10, 1));
+}
+
+updateCounters();
+setInterval(updateCounters, 1000);
+</script>
+  <footer>Made with ❤️ just for you</footer>
 
 <script>
 function openLetter() {
