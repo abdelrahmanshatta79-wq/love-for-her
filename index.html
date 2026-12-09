@@ -101,6 +101,45 @@ section {
   max-width: 900px;
 }
 
+/* الصورة الرئيسية أنا وكوكو ❤️ */
+.main-photo-section {
+  padding: 35px 15px;
+  max-width: 850px;
+  margin: 25px auto;
+  text-align: center;
+}
+
+.main-photo-section h2 {
+  color: #c2185b;
+  font-size: 27px;
+  margin-bottom: 25px;
+}
+
+.main-photo-frame {
+  max-width: 620px;
+  margin: 20px auto;
+  padding: 10px;
+  border-radius: 28px;
+  background: linear-gradient(135deg, #fff, #f8a9c5, #fff);
+  box-shadow: 0 0 20px rgba(233, 30, 99, 0.4),
+              0 0 40px rgba(233, 30, 99, 0.2);
+}
+
+.main-photo-frame img {
+  display: block;
+  width: 100%;
+  max-height: 650px;
+  object-fit: contain;
+  border-radius: 20px;
+}
+
+.main-photo-section p {
+  font-size: 20px;
+  font-weight: bold;
+  color: #c2185b;
+  margin-top: 20px;
+}
+
 .counter-box {
   background: rgba(255,255,255,0.8);
   padding: 20px;
@@ -186,6 +225,24 @@ footer {
   padding: 30px 10px;
   color: #ad1457;
 }
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 27px;
+  }
+
+  .main-photo-section h2 {
+    font-size: 23px;
+  }
+
+  .main-photo-frame {
+    padding: 7px;
+  }
+
+  .main-photo-section p {
+    font-size: 17px;
+  }
+}
 </style>
 </head>
 
@@ -205,8 +262,8 @@ footer {
   </div>
 </div>
 
-<section>
- <section class="main-photo-section">
+<!-- الصورة الرئيسية -->
+<section class="main-photo-section">
   <h2>كل الحكاية بدأت بيكي ❤️</h2>
 
   <div class="main-photo-frame">
@@ -216,18 +273,8 @@ footer {
   <p>وسط كل الناس، عيني اختارتك إنتي يا كوكو ❤️</p>
 </section>
 
-<h2>حكايتنا ❤️</h2>
-
-<div class="counter-box">
-  <h3>من أول ما اتقابلنا ❤️</h3>
-  <p class="counter" id="meet-counter">جاري الحساب...</p>
-</div>
-
-<div class="counter-box">
-  <h3>من أول ما قولنا بحبك ❤️</h3>
-  <p class="counter" id="love-counter">جاري الحساب...</p>
-</div>
-</section>
+<!-- حكايتنا والعدادات -->
+<section>
   <h2>حكايتنا ❤️</h2>
 
   <div class="counter-box">
